@@ -1,0 +1,61 @@
+:root {
+  --primary-color: #DEB654; /* Gold */
+  --secondary-color: #2b2b2b; /* Black */
+  --tertiary-color: #FFFFFF; /* White */
+  --bg-gray-color: #F6F6F6; /* Gray Bg */
+  --bluedark-color: #0E243D; /* Dark Blue */
+  --font-fesja: 'Roboto', Helvetica, sans-serif;
+  --font-fesja-secondary: 'Open Sans', Helvetica, sans-serif;
+  --font-fesja-title: 'Young Serif', Helvetica, sans-serif;
+}
+
+/* Import fonts from your computer */
+@font-face {
+  font-family: 'Roboto';
+  src: url('./assets/fonts/Roboto/Roboto-Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Young Serif';
+  src: url('./assets/fonts/Young-Serif/YoungSerif-Regular.otf') format('opentype');
+}
+@font-face {
+  font-family: 'Open Sans';
+  src: url('/Users/nermfrontend/fonts/OpenSans-Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  /* font-family: var(--font-fesja); */
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* Internet Explorer and Edge */
+  overscroll-behavior: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+.btn-primary {
+  background-color: var(--primary-color);
+  border-color: var(--primary-color);
+  color: var(--tertiary-color);
+}
+.btn:hover, .btn:focus, .btn:active {
+  background-color: color-mix(in srgb, var(--primary-color) 100%, #fff 10%);
+  border-color: var(--primary-color);
+  color: var(--tertiary-color);
+}
+.btn-check:checked+.btn, .btn.active, .btn.show, .btn:first-child:active, :not(.btn-check)+.btn:active {
+  background-color: color-mix(in srgb, var(--primary-color) 100%, #fff 10%);
+  border-color: var(--primary-color);
+  color: var(--tertiary-color);
+}

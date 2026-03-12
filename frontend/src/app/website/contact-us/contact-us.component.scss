@@ -1,0 +1,118 @@
+/*
+============ THESE STYLES WAS MADE THEM WITH MOBILE FIRST TECHNIQUE ============
+*/
+
+/* =========== HERO SECTION STYLES START =========== */
+#contact-us {
+  margin-top: 75px;
+}
+.hero-contact-section {
+  background-image: url('../../../assets/images/contact-images/_contact-image-1.webp');
+  background-size: cover;
+  min-height: 50vh;
+  background-repeat: no-repeat;
+  background-position: center;
+  color: white;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.hero-contact-title {
+  font-size: 2rem;
+  font-weight: 600;
+}
+.hero-contact-description {
+  max-width: 740px;
+  text-align: center;
+}
+/* =========== HERO SECTION STYLES END =========== */
+
+.padding-section {
+  padding: 4rem 0;
+}
+
+/* =========== CONTACT SECTION STYLES START =========== */
+.contact-image img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: rgba(0, 0, 0, 0.16) 0px 10px 36px 0px, rgba(0, 0, 0, 0.06) 0px 0px 0px 1px;
+}
+.contact-header {
+  .contact-tagline {
+    color: var(--primary-color);
+    font-size: 1rem;
+  }
+  .contact-title {
+    font-size: 2rem;
+    font-weight: 700;
+  }
+  .contact-description {
+    font-size: 1rem;
+  }
+}
+.btn.disabled, .btn:disabled, fieldset:disabled .btn {
+  color: var(--bs-btn-disabled-color);
+  pointer-events: none;
+  background-color: var(--primary-color);
+  border-color: var(--primary-color);
+  opacity: var(--bs-btn-disabled-opacity);
+  cursor: not-allowed;
+}
+.form-control:focus {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 0.2rem rgba(var(--primary-color-rgb), 0.25) !important;
+}
+/* =========== CONTACT SECTION STYLES END =========== */
+
+@media screen and (min-width: 768px) and (max-width: 1199px) {
+  .padding-section {
+    padding: 5rem 0;
+  }
+  /* =========== HERO SECTION STYLES START =========== */
+  .hero-contact-section {
+    min-height: 30vh;
+  }
+  /* =========== HERO SECTION STYLES END =========== */
+
+  /* =========== CONTACT SECTION STYLES START =========== */
+  .contact-image img {
+    width: 100%;
+  }
+  /* =========== CONTACT SECTION STYLES END =========== */
+
+}
+
+
+@media screen and (min-width: 1200px) {
+  .padding-section {
+    padding: 6rem 0;
+  }
+  /* =========== HERO SECTION STYLES START =========== */
+  .hero-contact-section {
+    min-height: 55vh;
+  }
+  .hero-contact-title {
+    font-size: 2.5rem;
+    font-weight: 600;
+  }
+  /* =========== HERO SECTION STYLES END =========== */
+
+  /* =========== CONTACT SECTION STYLES START =========== */
+  .contact-image img {
+    width: 100%;
+  }
+  .contact-header {
+    .contact-tagline {
+      color: var(--primary-color);
+      font-size: 1rem;
+    }
+    .contact-title {
+      font-size: 2.5rem;
+    }
+  }
+  /* =========== CONTACT SECTION STYLES END =========== */
+
+}

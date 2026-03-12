@@ -1,0 +1,26 @@
+.active {
+  font-weight: 500;
+}
+
+.navbar-brand img {
+  width: 100px;
+  max-width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+}
+
+.social-icon {
+  color: var(--primary-color);
+  font-size: 2rem;
+}
+
+.divider-line hr {
+  border: 0.5px solid black;
+}
+
+@media (min-width: 600px) {
+  .social-icon {
+    color: var(--primary-color);
+    font-size: 1.5rem;
+  }
+}

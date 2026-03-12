@@ -1,0 +1,154 @@
+<!-- HERO BANNER SECTION -->
+<section class="container-fluid hero-about-section" id="about-info-banner">
+  <div class="col-12 col-lg-8 d-flex flex-column align-items-center justify-content-center gap-3">
+    <h2 class="hero-about-title">FESJA Arizona</h2>
+    <p class="hero-about-description">Creemos que Dios tiene un plan poderoso para cada joven, y que el tiempo de actuar es ahora. Nuestra misión es conectar a la juventud con Dios, con su propósito y con su comunidad, brindando espacios donde puedan crecer espiritualmente, descubrir sus talentos y vivir su fe con pasión.</p>
+  </div>
+</section>
+
+<!-- STATISTICS SECTION -->
+<section class="container-fluid statistics-section padding-section">
+  <div class="container d-flex flex-column-reverse flex-lg-row align-items-center justify-content-between gap-5 gap-lg-0">
+    <div class="col-12 col-lg-6 statistics-image">
+      <img src="../../../assets/images/about-images/_about-image-2.webp" alt="Statistics image" draggable="false" loading="lazy">
+    </div>
+    <div class="col-12 col-lg-5 d-flex flex-column align-items-start justify-content-center gap-3 statistics-content">
+      <span class="tagline-statistics">Historias que inspiran</span>
+      <h2 class="section-statistics-title">Resultados que reflejan nuestro impacto juvenil</h2>
+      <p class="section-statistics-description">FESJA Arizona es la Federación de Jóvenes Adventistas Hispanos de Arizona, un movimiento dinámico que une a jóvenes de todas partes del estado con un solo propósito: predicar el evangelio hasta lo último de la tierra.</p>
+      <div class="statistics-cards d-flex flex-row align-items-start justify-content-between gap-4">
+        <div class="d-flex flex-column gap-4">
+          <div class="card-statistics d-flex flex-column gap-2">
+            <h3 class="card-title">12x</h3>
+            <p class="card-description">Aumento en la participación juvenil en eventos regionales</p>
+          </div>
+          <div class="card-statistics d-flex flex-column gap-2">
+            <h3 class="card-title">800+</h3>
+            <p class="card-description">Jóvenes impactados cada año</p>
+          </div>
+        </div>
+        <div class="d-flex flex-column gap-4">
+          <div class="card-statistics d-flex flex-column gap-2">
+            <h3 class="card-title">300%</h3>
+            <p class="card-description">Crecimiento en conexiones entre iglesias locales</p>
+          </div>
+          <div class="card-statistics d-flex flex-column gap-2">
+            <h3 class="card-title">100+</h3>
+            <p class="card-description">Testimonios de transformación espiritual</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VISION MISSION SECTION -->
+<section class="container-fluid vision-mission-section padding-section">
+  <div class="container d-flex flex-column-reverse flex-lg-row align-items-center justify-content-center gap-5">
+    <div class="col-12 col-lg-5 d-flex flex-column align-items-center justify-content-center vision-mission-image">
+      <img src="../../../assets/images/about-images/_about-image-6.png" alt="Values Image" draggable="false" loading="lazy">
+    </div>
+    <div class="col-12 col-lg-5 d-flex flex-column gap-5 gap-lg-4">
+      <div class="d-flex flex-column align-items-start gap-2">
+        <img src="../../../assets/icons/about-icons/_vision-icon.svg" alt="Vision Image" draggable="false" loading="lazy">
+        <h3 class="m-0 mision-mision-title">Nuestra Visión</h3>
+        <p class="m-0 mision-mision-description">Ser una generación apasionada por Jesús, comprometida con su Palabra y activa en la misión de llevar el evangelio hasta lo último de la tierra, viviendo una fe auténtica, relevante y contagiosa.</p>
+      </div>
+      <div class="d-flex flex-column align-items-start gap-2">
+        <img src="../../../assets/icons/about-icons/_mision-icon.svg" alt="Mision Image" draggable="false" loading="lazy">
+        <h3 class="m-0 mision-mision-title">Nuestra Misión</h3>
+        <p class="m-0 mision-mision-description">Conectar a los jóvenes hispanos de Arizona con Dios, con su identidad espiritual, con su comunidad y con la misión de compartir el evangelio por todos los medios posibles, formando discípulos que impacten su entorno con amor, verdad y esperanza.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VALUES SECTION -->
+<section class="container-fluid values-section padding-section">
+  <div class="container d-flex flex-column align-items-center justify-content-center gap-5">
+    <div class="col-12 col-md-9 col-lg-5 d-flex flex-column align-items-start align-items-md-center justify-content-center gap-2">
+      <h2 class="values-section-title">Nuestros Valores</h2>
+      <p class="values-section-description">Creemos firmemente que con un ejército de jóvenes bien preparados, ¡el evangelio puede llegar a todo rincón del mundo!</p>
+    </div>
+    <div class="col-12 values-content d-flex flex-column align-items-center justify-content-center gap-5 gap-md-5">
+      <div class="d-flex flex-wrap flex-column flex-md-row align-items-center justify-content-between gap-5 col-12">
+        <div *ngFor="let value of valuesFesja" class="card-values d-flex flex-column align-items-start justify-content-start gap-3 p-4">
+          <img [src]="value.icon" [alt]="value.title">
+          <h5 class="m-0 value-title">{{ value.title }}</h5>
+          <p class="m-0 value-description">{{ value.description }}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRESIDENT SECTION -->
+<section class="container-fluid president-section padding-section">
+  <div class="container d-flex flex-column flex-lg-row align-items-center justify-content-between gap-lg-5 gap-4">
+    <div class="col-12 col-lg-6 president-image d-flex align-items-center justify-content-center">
+      <img src="../../../assets/images/about-images/_about-image-3.webp" alt="President image" draggable="false" loading="lazy" loading="lazy">
+    </div>
+    <div class="col-12 col-lg-5 d-flex flex-column align-items-center align-items-lg-start justify-content-center gap-4 president-content">
+      <div class="d-flex flex-row align-items-center justify-content-start gap-2 stars-president">
+        <i class="bi bi-star-fill"></i>
+        <i class="bi bi-star-fill"></i>
+        <i class="bi bi-star-fill"></i>
+        <i class="bi bi-star-fill"></i>
+        <i class="bi bi-star-fill"></i>
+      </div>
+      <p class="president-description m-0">¡Bienvenido a la aventura más grande de tu vida! Este año, Dios nos ha dado una misión clara: llevar el evangelio hasta lo último de la Tierra. Y no se trata solo de ir lejos… se trata de ir con todo. Ir a tu escuela, a tu barrio, a tus redes sociales, a tus amigos. Ir donde Jesús iría.</p>
+      <div class="president-signature d-flex flex-row align-items-center justify-content-center gap-4">
+        <div class="president-signature-text d-flex flex-column align-items-start gap-2">
+          <p class="m-0 president-name">Ptr. César Sánchez</p>
+          <p class="m-0 president-position">Presidente FESJA Arizona</p>
+        </div>
+        <div class="line-division"></div>
+        <div class="president-signature-image">
+          <img src="../../../assets/images/about-images/_about-image-5.webp" alt="Firma del Presidente" draggable="false" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TEAM SECTION -->
+<section class="container-fluid team-section padding-section">
+  <div class="container d-flex flex-column align-items-center justify-content-center gap-5">
+    <div class="team-section-header col-12 col-md-12 col-lg-7 d-flex flex-column align-items-center justify-content-center gap-4">
+      <div class="d-flex flex-column align-items-center justify-content-center gap-1">
+        <span class="m-0 tagline-statistics">Conoce</span>
+        <h2 class="team-section-title m-0">Nuestro Equipo</h2>
+      </div>
+      <p class="team-section-description text-center">Conoce al grupo de jóvenes comprometidos con el llamado de Dios, unidos por la pasión de servir, liderar y transformar vidas. Cada miembro de este equipo ha sido elegido con propósito para organizar, guiar y acompañarte en esta experiencia espiritual.</p>
+    </div>
+    <div class="team-members d-flex flex-wrap align-items-start justify-content-around col-12 col-md-12">
+      <div *ngFor="let member of teamMembers" class="team-member-card d-flex flex-column align-items-center justify-content-center gap-3 col-5 col-md-3">
+        <div class="team-member-image d-flex flex-column align-items-center justify-content-end">
+          <img class="member-figure" [src]="member.image" alt="{{member.name}}" draggable="false" loading="lazy">
+          <!-- <img class="member-blob" [src]="'/assets/icons/bg-team/_shape-' + (teamMembers.indexOf(member) + 1) + '.png'" alt="{{member.name}}" draggable="false" loading="lazy" /> -->
+        </div>
+        <div class="team-member-info d-flex flex-column align-items-center justify-content-center text-center gap-1">
+          <p class="member-position m-0">{{ member.position }}</p>
+          <h5 class="member-name m-0">{{ member.name }}</h5>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BANNER SECTION -->
+<section class="container-fluid cta-banner-section">
+  <div class="container d-flex flex-column flex-lg-row align-items-center justify-content-between gap-4 gap-md-5 gap-lg-0">
+    <div class="cta-banner-header d-flex flex-column align-items-start justify-content-center gap-3 col-12 col-lg-5">
+      <h6 class="m-0 cta-banner-tagline">¡Únete a FESJA Arizona!</h6>
+      <h2 class="m-0 cta-banner-title">¿Listo para una experiencia que transformará tu fe?</h2>
+    </div>
+    <div class="cta-banner-buttons d-flex flex-column align-items-start justify-content-center gap-4 col-12 col-lg-5">
+      <p class="m-0 cta-banner-description">Únete al grupo de jóvenes que están marcando la diferencia. Conoce más sobre quiénes somos, regístrate para nuestro próximo evento y ponte en contacto con nosotros si tienes dudas. ¡FESJA Arizona te está esperando!</p>
+      <div class="cta-banner-actions d-flex flex-row align-items-start justify-content-center gap-4">
+        <a href="/#events" class="btn btn-light">Nuestros eventos</a>
+        <a href="/contacto" class="btn btn-outline-light">Contáctanos</a>
+      </div>
+    </div>
+  </div>
+</section>

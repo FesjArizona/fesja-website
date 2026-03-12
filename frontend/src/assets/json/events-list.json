@@ -1,0 +1,121 @@
+[
+  {
+    "titulo": "MEGA Sociedad de Jóvenes",
+    "fecha": [26, "Sábado", "Julio", 2025],
+    "categoria": 2025,
+    "locacion": "Phoenix, Arizona",
+    "descripcion": "Un evento masivo para jóvenes de todas las edades, lleno de actividades, retos y oportunidades para crecer en la fe."
+  },
+  {
+    "titulo": "Gran Convocación Fesja",
+    "fecha": [27, "Sábado", "Septiembre", 2025],
+    "categoria": 2025,
+    "locacion": "Phoenix, Arizona",
+    "descripcion": "Una gran reunión de jóvenes y líderes de la iglesia para compartir experiencias, aprender y fortalecer la comunidad."
+  },
+  {
+    "titulo": "Retiro de Jóvenes Arizona",
+    "fecha": ["24-26", "Viernes", "Octubre", 2025],
+    "categoria": 2025,
+    "locacion": "Prescott, Arizona",
+    "descripcion": "Retiro Fesja Arizona es un retiro espiritual de fin de semana para jóvenes a nivel Conferencia, con actividades al aire libre, estudios bíblicos y momentos de reflexión."
+  },
+  {
+    "titulo": "Talleres de Salud",
+    "fecha": ["5-6", "Viernes", "Diciembre", 2025],
+    "categoria": 2025,
+    "locacion": "Cada zona, Arizona",
+    "descripcion": "Talleres de Salud es un evento diseñado para promover el bienestar físico, mental y espiritual de los jóvenes, con actividades interactivas y charlas inspiradoras impartidas por expertos a nivel de cada zona."
+  },
+  {
+    "titulo": "Recepción de Sábado",
+    "fecha": ["9", "Viernes", "Enero", 2026],
+    "categoria": 2026,
+    "locacion": "Phoenix, Arizona",
+    "descripcion": "Se recibirá el Sábado en conjunto de jóvenes de todas las iglesias adventistas de Arizona"
+  },
+  {
+    "titulo": "Inicia reto de Salud Mental",
+    "fecha": ["10", "Sábado", "Enero", 2026],
+    "categoria": 2026,
+    "locacion": "Por zona, Arizona",
+    "descripcion": "Se publicarán retos para hacer durante un mes sobre salud mental"
+  },
+  {
+    "titulo": "Termina reto Salud Mental",
+    "fecha": ["8", "Domingo", "Febrero", 2026],
+    "categoria": 2026,
+    "locacion": "Por zona, Arizona",
+    "descripcion": "Termina el último reto de salud mental"
+  },
+  {
+    "titulo": "Amaneciendo con Jesús",
+    "fecha": ["8", "Domingo", "Febrero", 2026],
+    "categoria": 2026,
+    "locacion": "Por zona, Arizona",
+    "descripcion": "Cada iglesia y zona de Arizona se reunen para ir a caminar a un valle o montaña desde las 7 am para reecontrarse con Jesús a través de la naturaleza."
+  },
+  {
+    "titulo": "Ruta JA",
+    "fecha": ["14-20", "Sábado", "Marzo", 2026],
+    "categoria": 2026,
+    "locacion": "Por zona, Arizona",
+    "descripcion": "Todos los jóvenes de Arizona apoyando a la comunidad y tomando parte en la vida espiritual de las personas."
+  },
+  {
+    "titulo": "Global Youth Day",
+    "fecha": ["21", "Sábado", "Marzo", 2026],
+    "categoria": 2026,
+    "locacion": "Por zona, Arizona",
+    "descripcion": "Los proyectos a menudo incluyen alimentar a los hambrientos, visitar hogares de ancianos o limpiezas comunitarias."
+  },
+  {
+    "titulo": "Amaneciendo con Jesús",
+    "fecha": ["5", "Domingo", "Abril", 2026],
+    "categoria": 2026,
+    "locacion": "Por zona, Arizona",
+    "descripcion": "Cada iglesia y zona de Arizona se reunen para ir a caminar a un valle o montaña desde las 7 am para reecontrarse con Jesús a través de la naturaleza."
+  },
+  {
+    "titulo": "MEGA Sociedad de Jóvenes",
+    "fecha": ["18", "Sábado", "Abril", 2026],
+    "categoria": 2026,
+    "locacion": "Phoenix, Arizona",
+    "descripcion": "Un evento masivo para jóvenes de todas las edades, lleno de actividades, retos y oportunidades para crecer en la fe."
+  },
+  {
+    "titulo": "Torneo Deportivo",
+    "fecha": ["19", "Domingo", "Abril", 2026],
+    "categoria": 2026,
+    "locacion": "Phoenix, Arizona",
+    "descripcion": "Un torneo relampago donde varios equipos de soccer se enfrentan y quedará un campeón en primer lugar, y el segundo lugar, premienadolos con trofeos."
+  },
+  {
+    "titulo": "MEGA Sociedad de Jóvenes",
+    "fecha": ["18", "Domingo", "Julio", 2026],
+    "categoria": 2026,
+    "locacion": "Phoenix, Arizona",
+    "descripcion": "Un evento masivo para jóvenes de todas las edades, lleno de actividades, retos y oportunidades para crecer en la fe."
+  },
+  {
+    "titulo": "Gran Convocación Hispana",
+    "fecha": ["26", "Sábado", "Septiembre", 2026],
+    "categoria": 2026,
+    "locacion": "Phoenix, Arizona",
+    "descripcion": "Una gran reunión de jóvenes y líderes de la iglesia para compartir experiencias, aprender y fortalecer la comunidad."
+  },
+  {
+    "titulo": "Congreso Nivel Unión",
+    "fecha": ["16-18", "Viernes", "Octubre", 2026],
+    "categoria": 2026,
+    "locacion": "Phoenix, Arizona",
+    "descripcion": "Congreso Fesja Arizona es un retiro espiritual de fin de semana para jóvenes a nivel Unión, con actividades al aire libre, estudios bíblicos y momentos de reflexión."
+  },
+  {
+    "titulo": "Amaneciendo con Jesús",
+    "fecha": ["15", "Domingo", "Noviembre", 2026],
+    "categoria": 2026,
+    "locacion": "Por zona, Arizona",
+    "descripcion": "Cada iglesia y zona de Arizona se reunen para ir a caminar a un valle o montaña desde las 7 am para reecontrarse con Jesús a través de la naturaleza."
+  }
+]

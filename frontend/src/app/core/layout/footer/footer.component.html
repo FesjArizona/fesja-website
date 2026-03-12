@@ -1,0 +1,50 @@
+<!-- <footer>
+  <div class="container-fluid">
+    <div class="row">
+      <div class="col-12 text-center">
+        <p class="text-muted mb-0">© 2023 FESJA. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </div>
+</footer> -->
+
+<footer class="bg-body-light d-flex flex-column justify-content-between align-items-center py-5 py-lg-4">
+  <div class="container d-flex flex-column flex-lg-row justify-content-between align-items-center gap-4 gap-lg-0">
+    <div>
+      <a class="navbar-brand m-0 p-0" routerLink="/inicio">
+        <img src="assets/logo/logo-black-gold.webp" alt="Logo Fesja" draggable="false" loading="lazy">
+      </a>
+    </div>
+    <div>
+      <ul class="navbar-nav d-flex flex-row gap-4 gap-lg-3 align-items-center">
+        <li class="nav-item">
+          <a class="nav-link" [routerLinkActive]="['active']" routerLink="/inicio">Inicio</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" [routerLinkActive]="['active']" routerLink="/nosotros">Sobre Nosotros</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" [routerLinkActive]="['active']" href="#next-events">Eventos</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" [routerLinkActive]="['active']" routerLink="/contacto">Contacto</a>
+        </li>
+      </ul>
+    </div>
+    <div class="social-media-icons d-flex flex-row align-items-stretch justify-content-center gap-4 gap-lg-3">
+      <a href="https://www.facebook.com/fesjaaz" target="_blank"><i class="social-icon bi bi-facebook"></i></a>
+      <a href="https://www.instagram.com/fesjaaz/" target="_blank"><i class="social-icon bi bi-instagram"></i></a>
+      <a href="https://www.youtube.com/@fesjaarizona6931" target="_blank"><i class="social-icon bi bi-youtube"></i></a>
+    </div>
+  </div>
+  <div class="container-fluid divider-line my-4 my-lg-2">
+    <hr class="col-12">
+  </div>
+  <div class="container-fluid text-center gap-5 gap-lg-4 d-flex flex-column flex-lg-row align-items-center justify-content-center">
+    <p class="text-muted mb-0">© {{ year }} FESJA Arizona. Todos los derechos reservados.</p>
+    <div class="d-flex flex-row gap-3">
+      <a class="text-muted" [routerLinkActive]="['active']" routerLink="/politicas-de-privacidad">Políticas de Privacidad</a>
+      <a class="text-muted" [routerLinkActive]="['active']" routerLink="/terminos-condiciones">Términos y Condiciones</a>
+    </div>
+  </div>
+</footer>

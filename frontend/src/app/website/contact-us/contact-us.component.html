@@ -1,0 +1,47 @@
+<!-- HERO BANNER SECTION -->
+<section class="container-fluid hero-contact-section" id="contact-us">
+  <div class="col-12 col-lg-8 d-flex flex-column align-items-center justify-content-center gap-3">
+    <h2 class="hero-contact-title">Contáctanos</h2>
+    <p class="hero-contact-description">¿Tienes preguntas, ideas o quieres colaborar con FESJA Arizona? Estamos aquí para escucharte. Escríbenos y con gusto te responderemos lo antes posible.</p>
+  </div>
+</section>
+
+<!-- CONTACT FORM SECTION -->
+<section class="container-fluid contact-form-section padding-section">
+  <div class="container d-flex flex-column-reverse flex-md-row align-items-center justify-content-between gap-5 gap-lg-0">
+    <div class="col-12 col-md-5 col-lg-5 d-flex flex-column align-items-start justify-content-center gap-4 contact-image">
+      <img src="../../../assets/images/contact-images/_contact-image-2.webp" alt="Image contact" loading="lazy" draggable="false">
+    </div>
+    <div class="d-flex flex-column align-items-start col-12 col-md-6 gap-5">
+      <div class="contact-header d-flex flex-column align-items-start justify-content-center gap-2">
+        <p class="m-0 contact-tagline">Fesja Arizona</p>
+        <h2 class="contact-title">Conecta con nosotros</h2>
+        <p class="m-0 contact-description">Envíanos mensaje y en breve nos pondremos en contacto contigo.</p>
+      </div>
+      <form [formGroup]="contactForm" class="col-12 d-flex flex-column form-contact gap-4" (ngSubmit)="submitEmail()">
+        <div class="form-floating col-12">
+          <input type="text" class="form-control" id="floatingInput" placeholder="Nombre Completo" formControlName="name" required autocomplete="off">
+          <label for="floatingInput">Nombre</label>
+        </div>
+        <div class="form-floating col-12">
+          <input type="email" class="form-control" id="floatingInput" placeholder="name@example.com" formControlName="email" required autocomplete="off">
+          <label for="floatingInput">Correo Electrónico</label>
+        </div>
+        <!-- Honeypot field for spam bots -->
+        <div class="form-floating col-12" style="display:none;">
+          <input type="text" class="form-control" id="floatingInput" tabindex="-1" placeholder="Subject here" formControlName="honeypot" autocomplete="off">
+          <label for="floatingInput">Subject</label>
+        </div>
+        <div class="form-floating col-12">
+          <textarea class="form-control" placeholder="Leave a comment here" id="floatingTextarea2" rows="10" formControlName="message" autocomplete="off" style="height: 190px;"></textarea>
+          <!-- <textarea class="form-control" placeholder="Leave a comment here" id="floatingTextarea2"
+            style="height: 100px" formControlName="message"></textarea> -->
+          <label for="floatingTextarea2">Mensaje</label>
+        </div>
+        <div class="col-12">
+          <button type="submit" [disabled]="contactForm.invalid" class="btn btn-primary col-12 col-lg-3 py-2">Enviar Mensaje</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>

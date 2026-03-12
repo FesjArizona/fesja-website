@@ -1,0 +1,72 @@
+[
+  {
+    "image": "assets/images/about-images/_team-images/_member-image-elizabeth.png",
+    "position": "Vicepresidente Phoenix",
+    "name": "Elizabeth Coss"
+  },
+  {
+    "image": "assets/images/about-images/_team-images/_member-image-daniel.png",
+    "position": "Vicepresidente Tucson",
+    "name": "Daniel Carrizoza"
+  },
+  {
+    "image": "assets/images/about-images/_team-images/_member-image-odalys.png",
+    "position": "Vicepresidente Yuma",
+    "name": "Odalys Castillo"
+  },
+  {
+    "image": "assets/images/about-images/_team-images/_member-image-haley.png",
+    "position": "Secretaria",
+    "name": "Haley Armenta"
+  },
+  {
+    "image": "assets/images/about-images/_team-images/_member-image-adriana.png",
+    "position": "Secretaria",
+    "name": "Adriana Aviles"
+  },
+  {
+    "image": "assets/images/about-images/_team-images/_member-image-chan.png",
+    "position": "Consejero Fesja",
+    "name": "Ptr Pablo Chan"
+  },
+  {
+    "image": "assets/images/about-images/_team-images/_member-image-ruby.png",
+    "position": "Tesorero",
+    "name": "Ruby Gonsalez"
+  },
+  {
+    "image": "assets/images/about-images/_team-images/_member-image-marlon.png",
+    "position": "Coord. Actividades Devocionales",
+    "name": "Marlon Chiquete"
+  },
+  {
+    "image": "assets/images/about-images/_team-images/_member-image-john.png",
+    "position": "Coord. Actividades Misioneras",
+    "name": "John Morales"
+  },
+  {
+    "image": "assets/images/about-images/_team-images/_member-image-evelyn.png",
+    "position": "Coord. Actividades Musicales",
+    "name": "Evelyn Vallejo"
+  },
+  {
+    "image": "assets/images/about-images/_team-images/_member-image-eliasib.png",
+    "position": "Coord. Actividades Sociales y Recreativas",
+    "name": "Eliasib Chavira"
+  },
+  {
+    "image": "assets/images/about-images/_team-images/_member-image-nahum.png",
+    "position": "Coord. de Comunicación",
+    "name": "Nahum Ramirez"
+  },
+  {
+    "image": "assets/images/about-images/_team-images/_member-image-vanessa.png",
+    "position": "Coord. Social Media",
+    "name": "Vanessa Hernández"
+  },
+  {
+    "image": "assets/images/about-images/_team-images/_member-image-fernanda.png",
+    "position": "Coord. Actividades Educacionales y Salud",
+    "name": "Fernanda Ruiz"
+  }
+]

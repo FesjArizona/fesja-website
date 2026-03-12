@@ -1,0 +1,87 @@
+<nav class="navbar navbar-expand-lg navbar-light bg-body border-bottom sticky-top w-100 shadow-lg" id="navbar-main">
+  <div class="container">
+    <a class="navbar-brand m-0 p-0" routerLink="/inicio">
+      <img src="assets/logo/logo-black-gold.webp" alt="Logo Fesja" draggable="false" loading="lazy">
+    </a>
+    <button
+    type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasRight" aria-controls="offcanvasRight" class="navbar-toggler d-lg-none">
+      <i class="bi bi-list-nested"></i>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNavDropdown">
+      <ul class="navbar-nav mx-auto my-2 my-lg-0">
+        <li class="nav-item">
+          <a class="nav-link" [routerLinkActive]="['active']" routerLink="/inicio">Inicio</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" [routerLinkActive]="['active']" routerLink="/nosotros">Sobre Nosotros</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="/inicio#events" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Eventos
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" target="_blank" href="https://congreso-juvenil.fesjaz.com">Congreso Juvenil</a></li>
+            <li><a class="dropdown-item" href="https://www.facebook.com/photo?fbid=1006580114844942&set=a.470214768481482" target="_blank">Gran Convocación</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="https://www.facebook.com/photo?fbid=1163010312535254&set=a.470214765148149" target="_blank">MegaSociedad de Jóvenes</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/inicio#gallery">Galería</a>
+        </li>
+      </ul>
+    </div>
+    <div class="d-none d-lg-flex">
+      <a routerLink="/contacto" class="btn btn-primary">Contáctanos</a>
+    </div>
+  </div>
+</nav>
+
+<div class="offcanvas offcanvas-end d-lg-none" tabindex="-1" id="offcanvasRight" aria-label="Offcanvas right">
+  <div class="offcanvas-header">
+    <button type="button" class="btn-close p-0 m-0 fs-5" data-bs-dismiss="offcanvas" aria-label="Close">
+    </button>
+  </div>
+  <div class="offcanvas-body d-flex flex-column justify-content-between px-4">
+    <div class="col">
+      <nav id="navbar-example3" class="h-75 flex-column align-items-stretch">
+        <ul class="navbar-nav navbar-mobile flex-column">
+          <li class="nav-item">
+            <a class="nav-link" [routerLinkActive]="['active']" routerLink="/inicio" data-bs-dismiss="offcanvas">Inicio</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" [routerLinkActive]="['active']" routerLink="/nosotros" data-bs-dismiss="offcanvas">Sobre Nosotros</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link dropdown-toggle" data-bs-toggle="collapse" href="#collapseMobile" role="button" aria-expanded="false"
+              aria-controls="collapseMobile">Eventos
+            </a>
+            <div class="collapse" id="collapseMobile">
+              <div class="card card-body border-0 ms-3 gap-3">
+                <li>
+                  <a class="dropdown-item" data-bs-dismiss="offcanvas" (click)="openLink('https://congreso-juvenil.fesjaz.com')">Congreso Juvenil</a>
+                </li>
+                <li>
+                  <a class="dropdown-item" data-bs-dismiss="offcanvas" (click)="openLink('https://www.facebook.com/photo?fbid=1006580114844942&set=a.470214768481482')">Gran Convocación</a>
+                </li>
+                <li>
+                  <a class="dropdown-item" data-bs-dismiss="offcanvas" (click)="openLink('https://www.facebook.com/photo?fbid=1163010312535254&set=a.470214765148149')">MegaSociedad de Jóvenes</a>
+                </li>
+              </div>
+            </div>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" [routerLink]="'/inicio'" fragment="gallery" data-bs-dismiss="offcanvas">Galería</a>
+          </li>
+        </ul>
+      </nav>
+      <div class="d-flex align-items-center justify-content-center">
+        <a routerLink="/contacto" class="btn btn-primary col-12" data-bs-dismiss="offcanvas">Contáctanos</a>
+      </div>
+    </div>
+    <div class="social-media-icons d-flex align-items-stretch justify-content-center gap-4 mb-5">
+      <a (click)="openLink('https://www.facebook.com/fesjaaz')" data-bs-dismiss="offcanvas"><i class="social-icon bi bi-facebook fs-1"></i></a>
+      <a (click)="openLink('https://www.instagram.com/fesjaaz/')" data-bs-dismiss="offcanvas"><i class="social-icon bi bi-instagram fs-1"></i></a>
+      <a (click)="openLink('https://www.youtube.com/@fesjaarizona6931')" data-bs-dismiss="offcanvas"><i class="social-icon bi bi-youtube fs-1"></i></a>
+    </div>
+</div>

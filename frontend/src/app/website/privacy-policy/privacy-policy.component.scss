@@ -1,0 +1,89 @@
+/*
+============ THESE STYLES WAS MADE THEM WITH MOBILE FIRST TECHNIQUE ============
+*/
+
+#privacy-banner {
+  margin-top: 75px;
+}
+.padding-section {
+  padding: 3rem 0;
+}
+
+/* =========== HERO SECTION STYLES START ===========*/
+.privacy-policy-section {
+  background-color: var(--bg-gray-color);
+}
+.section-title {
+  font-size: 2rem;
+  font-weight: bold;
+  text-align: center;
+}
+.last-updated {
+  color: var(--text-muted-color);
+}
+.section-description {
+  color: var(--text-dark-color);
+  text-align: center;
+}
+/* =========== HERO SECTION STYLES END ===========*/
+
+/* =========== CONTENT SECTION DESKTOP STYLES START ===========*/
+.privacy-policy-content {
+  .privacy-policy-title {
+    font-size: 2rem;
+    font-weight: bold;
+  }
+  .line-divisor {
+    width: 3px;
+    height: 120px;
+    background-color: black;
+  }
+  .quote {
+    font-size: 18px;
+    font-style: italic;
+    color: var(--text-dark-color);
+  }
+}
+/* =========== CONTENT SECTION DESKTOP STYLES END ===========*/
+
+
+
+@media (min-width: 768px) {
+  .padding-section {
+    padding: 6rem 0;
+  }
+  /* =========== HERO SECTION DESKTOP STYLES START ===========*/
+  .section-title {
+    font-size: 2.5rem;
+    font-weight: bold;
+    text-align: center;
+  }
+  .last-updated {
+    color: var(--text-muted-color);
+  }
+  .section-description {
+    color: var(--text-dark-color);
+    text-align: center;
+  }
+  /* =========== HERO SECTION DESKTOP STYLES END ===========*/
+
+  /* =========== CONTENT SECTION DESKTOP STYLES START ===========*/
+  .privacy-policy-content {
+    .privacy-policy-title {
+      font-size: 2rem;
+      font-weight: bold;
+    }
+    .line-divisor {
+      width: 3px;
+      height: 90px;
+      background-color: black;
+    }
+    .quote {
+      font-size: 22px;
+      font-style: italic;
+      color: var(--text-dark-color);
+    }
+  }
+  /* =========== CONTENT SECTION DESKTOP STYLES END ===========*/
+
+}

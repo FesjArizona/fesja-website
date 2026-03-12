@@ -1,0 +1,394 @@
+/*
+============ THESE STYLES WAS MADE THEM WITH MOBILE FIRST TECHNIQUE ============
+*/
+
+/* =========== HERO SECTION STYLES START =========== */
+#about-info-banner {
+  margin-top: 75px;
+}
+.hero-about-section {
+  background-image: url('../../../assets/images/about-images/_about-image-1.webp');
+  background-size: cover;
+  min-height: 50vh;
+  background-repeat: no-repeat;
+  background-position: center;
+  color: white;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.hero-about-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+.hero-about-description {
+  max-width: 740px;
+  text-align: center;
+}
+/* =========== HERO SECTION STYLES END =========== */
+
+.padding-section {
+  padding: 3rem 0;
+}
+
+/* =========== STATISTICS SECTION STYLES START =========== */
+.statistics-image img{
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: rgba(0, 0, 0, 0.16) 0px 10px 36px 0px, rgba(0, 0, 0, 0.06) 0px 0px 0px 1px;
+}
+.statistics-content {
+  .tagline-statistics {
+    font-size: 1rem;
+    color: var(--primary-color);
+    font-weight: 400;
+  }
+  .section-statistics-title {
+    font-size: 1.8rem;
+    font-weight: bold;
+  }
+  .section-statistics-description {
+    font-size: 1rem;
+  }
+}
+.statistics-cards {
+  .card-statistics {
+    .card-title {
+      font-weight: bold;
+    }
+  }
+}
+
+/* =========== STATISTICS SECTION STYLES END =========== */
+
+/* =========== VISION MISSION SECTION STYLES START =========== */
+.subtitle-section-title {
+  font-size: 2rem;
+  color: #DEB654;
+  font-weight: 600;
+}
+.subtitle-section-description {
+  font-size: 1rem;
+  color: var(--secondary-color);
+}
+.mision-mision-title {
+  font-weight: bold;
+}
+.vision-mission-image img {
+  width: 250px;
+  max-width: 100%;
+  height: auto;
+}
+/* =========== VISION MISSION SECTION STYLES END =========== */
+
+/* =========== VALUES SECTION STYLES START =========== */
+.values-section-title {
+  font-size: 2rem;
+  font-weight: bold;
+}
+.values-section-description {
+  text-align: left;
+}
+.values-content {
+  .card-values {
+    width: 270px;
+    height: 250px;
+    background-image: url('../../../assets/icons/about-icons/_values-bg.svg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    border-radius: 15px;
+    border: none !important;
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 10px 36px 0px, rgba(0, 0, 0, 0.06) 0px 0px 0px 1px;
+  }
+}
+li.value-fesja {
+  font-size: 15px;
+  padding: 1rem 1.2rem;
+  font-weight: 700;
+  background: #F9F9F9;
+  border-radius: 300px;
+}
+/* =========== VALUES SECTION STYLES END =========== */
+
+/* =========== PRESIDENT SECTION STYLES START =========== */
+.president-section {
+  background-color: var(--bg-gray-color);
+}
+.president-image img {
+  width: 50%;
+  max-width: 100%;
+  height: auto;
+  filter: drop-shadow(rgba(0, 0, 0, 0.16) 0px 10px 36px 0px, rgba(0, 0, 0, 0.06) 0px 0px 0px 1px);
+  /* box-shadow: rgba(0, 0, 0, 0.16) 0px 10px 36px 0px, rgba(0, 0, 0, 0.06) 0px 0px 0px 1px; */
+  border-radius: 100%;
+}
+.stars-president {
+  color: #DEB654;
+  filter: brightness(1.05);
+}
+.president-description {
+  text-align: center;
+  font-size: 1rem;
+  font-weight: 700;
+  max-width: 95%;
+}
+.president-signature {
+  .president-signature-text {
+    .president-name {
+      color: var(--primary-color);
+      font-weight: 700;
+    }
+  }
+}
+.line-division {
+  width: 2px;
+  background: black;
+  height: 60px;
+}
+.president-signature-image img {
+  width: 100%;
+  max-width: 90px;
+  height: auto;
+}
+/* =========== PRESIDENT SECTION STYLES END =========== */
+
+/* =========== TEAM SECTION STYLES START =========== */
+.team-section-header {
+    .tagline-statistics {
+      font-size: 1rem;
+      color: var(--primary-color);
+      font-weight: 400;
+    }
+    .team-section-title {
+      font-size: 2rem;
+      font-weight: bold;
+    }
+  }
+  .team-members {
+    gap: 5rem;
+    .team-member-card {
+      .team-member-image {
+        .member-figure {
+          width: 80%;
+        }
+      }
+      .team-member-info {
+        .member-position {
+          font-size: 15px;
+          font-weight: 300;
+          color: goldenrod;
+        }
+        .member-name {
+          font-size: 20px;
+          font-weight: bold;
+        }
+      }
+    }
+  }
+/* =========== TEAM SECTION STYLES END =========== */
+
+/* =========== CTA BANNER SECTION STYLES START =========== */
+.cta-banner-section {
+  background-image: url('../../../assets/images/about-images/_about-image-4.webp');
+  background-size: cover;
+  min-height: 60vh;
+  background-repeat: no-repeat;
+  background-position: center;
+  color: white;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.cta-banner-header {
+  .cta-banner-title {
+    font-weight: bold;
+    font-size: 2rem;
+  }
+}
+/* =========== CTA BANNER SECTION STYLES END =========== */
+
+
+
+@media screen and (min-width: 768px) and (max-width: 1199px) {
+  .padding-section {
+    padding: 6rem 0;
+  }
+  /* =========== HERO SECTION DESKTOP STYLES START ===========*/
+  .hero-about-section {
+    min-height: 30vh;
+  }
+  .hero-about-title {
+    font-size: 3rem;
+  }
+  /* =========== HERO SECTION DESKTOP STYLES END =========== */
+
+  /* =========== STATISTICS SECTION STYLES START =========== */
+  .statistics-content {
+    .section-statistics-title {
+      font-size: 2.5rem;
+      font-weight: bold;
+    }
+    .section-statistics-description {
+      font-size: 1rem;
+    }
+  }
+  /* =========== STATISTICS SECTION STYLES END =========== */
+
+  /* =========== VISION MISSION SECTION STYLES START =========== */
+  .vision-mission-image img {
+    width: 400px;
+    max-width: 100%;
+    height: auto;
+  }
+  /* =========== VISION MISSION SECTION STYLES END =========== */
+
+  /* =========== VALUES SECTION STYLES START =========== */
+  .values-section-title {
+    font-size: 2rem;
+    font-weight: bold;
+  }
+  .values-section-description {
+    text-align: center;
+  }
+  li.value-fesja {
+    font-size: 1rem;
+    padding: 1rem 1.4rem;
+    font-weight: 700;
+    background: #F9F9F9;
+    border-radius: 300px;
+  }
+  /* =========== VALUES SECTION STYLES END =========== */
+
+  /* =========== PRESIDENT SECTION STYLES START =========== */
+  .president-image img {
+    width: 40%;
+  }
+  /* =========== PRESIDENT SECTION STYLES END =========== */
+
+  /* =========== TEAM SECTION STYLES START =========== */
+  /* =========== TEAM SECTION STYLES END =========== */
+
+  /* =========== CTA BANNER SECTION STYLES START =========== */
+  .cta-banner-section {
+    min-height: 40vh;
+  }
+  .cta-banner-header {
+    .cta-banner-title {
+      font-size: 2.35rem;
+    }
+  }
+  /* =========== CTA BANNER SECTION STYLES END =========== */
+}
+
+
+
+@media screen and (min-width: 1200px) {
+  .padding-section {
+    padding: 6rem 0;
+  }
+  /* =========== HERO SECTION DESKTOP STYLES START =========== */
+  .hero-about-section {
+    min-height: 60.5vh;
+  }
+  .hero-about-title {
+    font-size: 3rem;
+  }
+  .hero-about-description {
+    max-width: 740px;
+  }
+  /* =========== HERO SECTION DESKTOP STYLES END =========== */
+
+  /* =========== STATISTICS SECTION STYLES START =========== */
+  .statistics-content {
+    .section-statistics-title {
+      font-size: 2.5rem;
+      font-weight: bold;
+    }
+    .section-statistics-description {
+      font-size: 1rem;
+    }
+  }
+  /* =========== STATISTICS SECTION STYLES END =========== */
+
+  /* =========== VISION MISSION SECTION STYLES START =========== */
+  .vision-mission-image img {
+    width: 400px;
+    max-width: 100%;
+    height: auto;
+  }
+  /* =========== VISION MISSION SECTION STYLES END =========== */
+
+  /* =========== VALUES SECTION STYLES START =========== */
+  .values-section-title {
+    font-size: 2rem;
+    font-weight: bold;
+  }
+  .values-section-description {
+    text-align: center;
+  }
+  li.value-fesja {
+    font-size: 1rem;
+    padding: 1rem 1.4rem;
+    font-weight: 700;
+    background: #F9F9F9;
+    border-radius: 300px;
+  }
+  /* =========== VALUES SECTION STYLES END =========== */
+
+  /* =========== PRESIDENT SECTION STYLES START =========== */
+  .president-image img {
+    width: 80%;
+    max-width: 100%;
+  }
+  .president-description {
+    text-align: start;
+  }
+  /* =========== PRESIDENT SECTION STYLES END =========== */
+
+  /* =========== TEAM SECTION STYLES START =========== */
+  .team-section-header {
+    .tagline-statistics {
+      font-size: 1rem;
+      color: var(--primary-color);
+      font-weight: 400;
+    }
+    .team-section-title {
+      font-size: 2.5rem;
+      font-weight: bold;
+    }
+  }
+  .team-members {
+    gap: 5rem;
+    .team-member-card {
+      .team-member-image {
+        .member-figure {
+          width: 90%;
+        }
+      }
+      .team-member-info {
+        .member-name {
+          font-size: 20px;
+          font-weight: 600;
+        }
+      }
+    }
+  }
+  /* =========== TEAM SECTION STYLES END =========== */
+
+  /* =========== CTA BANNER SECTION STYLES START =========== */
+  .cta-banner-section {
+    min-height: 50vh;
+  }
+  .cta-banner-header {
+    .cta-banner-title {
+      font-size: 2.5rem;
+    }
+  }
+  /* =========== CTA BANNER SECTION STYLES END =========== */
+}

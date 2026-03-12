@@ -1,0 +1,42 @@
+[
+  {
+    "icon": "../../../assets/icons/about-icons/values-icons/_value-1.svg",
+    "title": "Cristocentrismo",
+    "description": "Jesús es el centro de nuestra vida, ministerio y mensaje."
+  },
+  {
+    "icon": "../../../assets/icons/about-icons/values-icons/_value-2.svg",
+    "title": "Servicio",
+    "description": "Vivimos para servir, siguiendo el ejemplo de Cristo."
+  },
+  {
+    "icon": "../../../assets/icons/about-icons/values-icons/_value-3.svg",
+    "title": "Unidad en la diversidad",
+    "description": "Celebramos nuestras diferencias culturales y personales como riqueza del cuerpo de Cristo."
+  },
+  {
+    "icon": "../../../assets/icons/about-icons/values-icons/_value-4.svg",
+    "title": "Pasión por la misión",
+    "description": "Vivimos con propósito, sabiendo que fuimos llamados a predicar con creatividad, valentía y entrega."
+  },
+  {
+    "icon": "../../../assets/icons/about-icons/values-icons/_value-5.svg",
+    "title": "Excelencia",
+    "description": "Damos lo mejor en todo lo que hacemos, porque lo hacemos para Dios."
+  },
+  {
+    "icon": "../../../assets/icons/about-icons/values-icons/_value-6.svg",
+    "title": "Espiritualidad auténtica",
+    "description": "Buscamos una relación diaria y real con Dios, que transforme nuestra vida y testimonio."
+  },
+  {
+    "icon": "../../../assets/icons/about-icons/values-icons/_value-7.svg",
+    "title": "Comunidad",
+    "description": "Fomentamos relaciones sanas, seguras y solidarias que reflejan el carácter de Cristo."
+  },
+  {
+    "icon": "../../../assets/icons/about-icons/values-icons/_value-8.svg",
+    "title": "Innovación evangelística",
+    "description": "Usamos todos los medios, digitales y presenciales, para alcanzar a esta generación con el mensaje eterno."
+  }
+]
