@@ -3,7 +3,7 @@ import { BrowserAnimationsModule } from '@angular/platform-browser/animations';
 import { BrowserModule } from '@angular/platform-browser';
 import { CommonModule } from '@angular/common';
 import { HomeModule } from './website/home.module';
-import { HttpClientModule } from '@angular/common/http';
+import { HttpClientModule, provideHttpClient } from '@angular/common/http';
 import { NgModule } from '@angular/core';
 import { RouterModule, RouterLink } from '@angular/router';
 
@@ -14,6 +14,8 @@ import { FooterComponent } from './core/layout/footer/footer.component';
 import { ContactUsComponent } from './website/contact-us/contact-us.component';
 import { ReactiveFormsModule } from '@angular/forms';
 import { NotFoundComponent } from './website/not-found/not-found.component';
+import { ResourcesComponent } from './website/resources/resources.component';
+import { ResourcesModule } from './website/resources/resources.module';
 
 
 @NgModule({
@@ -23,7 +25,7 @@ import { NotFoundComponent } from './website/not-found/not-found.component';
     NavBarComponent,
     FooterComponent,
     ContactUsComponent,
-    NotFoundComponent
+    NotFoundComponent,
   ],
   imports: [
     AppRoutingModule,
@@ -34,6 +36,7 @@ import { NotFoundComponent } from './website/not-found/not-found.component';
     ReactiveFormsModule,
     RouterLink,
     RouterModule,
+    ResourcesModule,
   ],
   providers: [],
   bootstrap: [AppComponent]
