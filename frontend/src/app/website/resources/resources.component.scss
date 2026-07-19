@@ -52,6 +52,16 @@
   gap: 24px;
 }
 
+@media (max-width: 450px) {
+  .resources__hero {
+    width: 100%;
+    height: 500px;
+    background-size: cover;
+    background-position: center center;
+    background-color: #d8d8d8;
+  }
+}
+
 @media (max-width: 900px) {
   .resources__grid {
     grid-template-columns: repeat(2, 1fr);
